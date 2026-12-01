@@ -1,0 +1,270 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "install-deps",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"install"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "typecheck-all",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"typecheck"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "install-connect-streams-package",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"install",
+				"--workspace",
+				"frontend",
+				"amazon-connect-streams"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "verify-typecheck",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"typecheck"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "verify-tests",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"test"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "frontend-verify",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"--workspace",
+				"frontend",
+				"run",
+				"test"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "frontend-typecheck",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"--workspace",
+				"frontend",
+				"run",
+				"typecheck"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "frontend-typecheck-latest",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"--workspace",
+				"frontend",
+				"run",
+				"typecheck"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "frontend-test-latest",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"--workspace",
+				"frontend",
+				"run",
+				"test"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "frontend-typecheck-split-flows",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"--workspace",
+				"frontend",
+				"run",
+				"typecheck"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "frontend-test-split-flows",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"--workspace",
+				"frontend",
+				"run",
+				"test"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "frontend-typecheck-guard",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"--workspace",
+				"frontend",
+				"run",
+				"typecheck"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "frontend-test-guard",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"--workspace",
+				"frontend",
+				"run",
+				"test"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "frontend-typecheck-ccp-persist",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"--workspace",
+				"frontend",
+				"run",
+				"typecheck"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "frontend-test-ccp-persist",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"--workspace",
+				"frontend",
+				"run",
+				"test"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "frontend-typecheck-msg-fix",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"--workspace",
+				"frontend",
+				"run",
+				"typecheck"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "frontend-typecheck-roster",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"--workspace",
+				"frontend",
+				"run",
+				"typecheck"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "frontend-test-roster",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"--workspace",
+				"frontend",
+				"run",
+				"test"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "frontend-typecheck-bridge-ui",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"--workspace",
+				"frontend",
+				"run",
+				"typecheck"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "frontend-test-bridge-ui",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"--workspace",
+				"frontend",
+				"run",
+				"test"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "full-typecheck-cases",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"typecheck"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "full-test-cases",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"test"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "backend-test-cases",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"--workspace",
+				"backend",
+				"run",
+				"test",
+				"--",
+				"--reporter=basic"
+			],
+			"isBackground": false
+		}
+	]
+}

@@ -1,0 +1,6 @@
+node_modules/
+dist/
+coverage/
+.DS_Store
+.env
+aws-connect-poc-backend-user-001_accessKeys.csv
